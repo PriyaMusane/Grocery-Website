@@ -1,0 +1,109 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .carousel-container {
+      position: relative;
+      overflow: hidden;
+      max-width: 100%;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .card {
+      flex: 0 0 200px; /* fixed card width */
+      margin: 0 10px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      padding: 15px;
+      text-align: center;
+      position: relative;
+    }
+
+    .discount {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: green;
+      color: #fff;
+      font-size: 13px;
+      font-weight: bold;
+      padding: 5px 8px;
+      border-radius: 6px;
+    }
+
+    .card img {
+      max-width: 100px;
+      margin: 10px auto;
+      display: block;
+    }
+
+    .card h3 {
+      font-size: 16px;
+      margin: 8px 0;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: gray;
+      margin: 5px 0;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      font-size: 14px;
+      color: #888;
+      margin-right: 5px;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #000;
+    }
+
+    .add-btn {
+      display: block;
+      background: green;
+      color: white;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+      width: 100%;
+      font-size: 15px;
+    }
+
+    /* Carousel buttons */
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #fff;
+      border: none;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+      cursor: pointer;
+      padding: 12px;
+      border-radius: 50%;
+      font-size: 18px;
+      z-index: 2;
+    }
+
+    .carousel-btn.left {
+      left: 5px;
+    }
+
+    .carousel-btn.right {
+      right: 5px;
+    }
